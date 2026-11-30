@@ -1,1063 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070d1d">
 <title>VISUAL ANIIMS</title>
-<link rel="icon" href="VISUAL ANIIMS.jpg" type="image/gif/png/jpg">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-
-/* =========================
-RESET
-========================= */
-
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  font-family:'Inter',sans-serif;
-  background:#050816;
-  color:white;
-  overflow-x:hidden;
-}
-
-/* =========================
-ANIMATED BACKGROUND
-========================= */
-
-.bg-animation{
-  position:fixed;
-  width:100%;
-  height:100%;
-  top:0;
-  left:0;
-  z-index:-2;
-  overflow:hidden;
-  background:
-  radial-gradient(circle at top left,#12203f 0%,transparent 40%),
-  radial-gradient(circle at bottom right,#0d4b5a 0%,transparent 35%),
-  #050816;
-}
-
-.bg-animation span{
-  position:absolute;
-  display:block;
-  width:25px;
-  height:25px;
-  background:rgba(0,255,255,0.08);
-  animation:animate 18s linear infinite;
-  bottom:-150px;
-  border-radius:50%;
-  box-shadow:0 0 25px rgba(0,255,255,0.3);
-}
-
-.bg-animation span:nth-child(1){
-  left:10%;
-  width:60px;
-  height:60px;
-  animation-duration:25s;
-}
-
-.bg-animation span:nth-child(2){
-  left:25%;
-  animation-duration:17s;
-}
-
-.bg-animation span:nth-child(3){
-  left:40%;
-  width:45px;
-  height:45px;
-  animation-duration:20s;
-}
-
-.bg-animation span:nth-child(4){
-  left:55%;
-  animation-duration:22s;
-}
-
-.bg-animation span:nth-child(5){
-  left:70%;
-  width:70px;
-  height:70px;
-  animation-duration:28s;
-}
-
-.bg-animation span:nth-child(6){
-  left:85%;
-  animation-duration:18s;
-}
-
-@keyframes animate{
-
-  0%{
-    transform:translateY(0) rotate(0deg);
-    opacity:0;
-  }
-
-  10%{
-    opacity:1;
-  }
-
-  100%{
-    transform:translateY(-1200px) rotate(720deg);
-    opacity:0;
-  }
-
-}
-
-/* =========================
-NAVBAR
-========================= */
-
-nav{
-  width:100%;
-  padding:20px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  position:fixed;
-  top:0;
-  z-index:1000;
-  backdrop-filter:blur(15px);
-  background:rgba(10,15,30,0.55);
-  border-bottom:1px solid rgba(255,255,255,0.08);
-}
-
-.logo{
-  font-size:28px;
-  font-weight:800;
-  letter-spacing:2px;
-  color:#00e5ff;
-}
-
-/* NAV LINKS */
-.nav-links{
-  display:flex;
-  gap:35px;
-}
-
-.nav-links a{
-  text-decoration:none;
-  color:white;
-  font-weight:500;
-  transition:0.3s;
-}
-
-.nav-links a:hover{
-  color:#00e5ff;
-}
-
-/* =========================
-HAMBURGER MENU
-========================= */
-
-.hamburger{
-  display:none;
-  flex-direction:column;
-  gap:5px;
-  cursor:pointer;
-}
-
-.hamburger span{
-  width:28px;
-  height:3px;
-  background:#00e5ff;
-  border-radius:5px;
-  transition:0.3s;
-}
-
-/* =========================
-HERO
-========================= */
-
-.hero{
-  min-height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:140px 7% 80px;
-}
-
-.hero-content{
-  max-width:1000px;
-}
-
-.hero h1{
-  font-size:47px;
-  font-weight:800;
-  line-height:1;
-  margin-bottom:25px;
-  background:linear-gradient(to right,#8263ff,#00ffb7);
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-}
-
-.hero p{
-  font-size:20px;
-  line-height:1.5;
-  color:#d8d8d8;
-  margin-bottom:45px;
-}
-
-.hero-buttons{
-  display:flex;
-  justify-content:center;
-  gap:20px;
-  flex-wrap:wrap;
-}
-
-.hero-buttons a{
-  text-decoration:none;
-  padding:16px 34px;
-  border-radius:14px;
-  font-weight:600;
-  transition:0.3s;
-}
-
-.btn-primary{
-  background:linear-gradient(135deg,#00e5ff,#00ffb7);
-  color:#000;
-}
-
-.btn-primary:hover{
-  transform:translateY(-4px);
-  box-shadow:0 0 30px rgba(0,255,255,0.4);
-}
-
-.btn-secondary{
-  border:1px solid rgba(255,255,255,0.2);
-  color:white;
-  background:rgba(255,255,255,0.05);
-}
-
-.btn-secondary:hover{
-  background:rgba(255,255,255,0.1);
-}
-
-/* =========================
-SECTION
-========================= */
-
-section{
-  padding:90px 7%;
-}
-
-.section-title{
-  font-size:45px;
-  text-align:center;
-  margin-bottom:15px;
-  font-weight:800;
-}
-
-.section-desc{
-  text-align:center;
-  color:#b9b9b9;
-  margin-bottom:60px;
-  font-size:18px;
-}
-
-/* =========================
-USE SOFTWARE
-========================= */
-
-.software-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-  gap:35px;
-  margin-top:50px;
-}
-
-.software-card{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  transition:0.4s;
-}
-
-.software-card:hover{
-  transform:translateY(-10px);
-}
-
-.software-circle{
-  width:160px;
-  height:160px;
-  border-radius:50%;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  background:rgba(255,255,255,0.05);
-  border:1px solid rgba(255,255,255,0.1);
-  backdrop-filter:blur(12px);
-  box-shadow:
-  0 0 25px rgba(0,255,255,0.12),
-  inset 0 0 20px rgba(255,255,255,0.03);
-  transition:0.4s;
-  overflow:hidden;
-}
-
-.software-circle:hover{
-  transform:scale(1.08);
-  box-shadow:
-  0 0 40px rgba(0,255,255,0.35),
-  0 0 70px rgba(130,99,255,0.2);
-}
-
-.software-circle img{
-  width:190px;
-  height:190px;
-  object-fit:contain;
-  filter:drop-shadow(0 0 15px rgba(255,255,255,0.2));
-}
-
-.software-card h3{
-  margin-top:18px;
-  font-size:20px;
-  font-weight:700;
-  color:white;
-}
-
-/* =========================
-PROJECTS
-========================= */
-
-.projects-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:30px;
-}
-
-.project-card{
-  background:rgba(255,255,255,0.05);
-  border:1px solid rgba(255,255,255,0.08);
-  border-radius:25px;
-  overflow:hidden;
-  transition:0.4s;
-  backdrop-filter:blur(10px);
-}
-
-.project-card:hover{
-  transform:translateY(-10px);
-  box-shadow:0 0 35px rgba(0,255,255,0.15);
-}
-
-.project-card img{
-  width:100%;
-  height:240px;
-  object-fit:cover;
-}
-
-.project-content{
-  padding:25px;
-}
-
-.project-content h3{
-  margin-bottom:12px;
-  font-size:24px;
-}
-
-.project-content p{
-  color:#c8c8c8;
-  line-height:1.7;
-}
-
-/* =========================
-WALLPAPER PROFILE
-========================= */
-
-.wallpaper-profile{
-  display:flex;
-  align-items:center;
-  gap:14px;
-  margin-top:10px;
-  margin-bottom:22px;
-}
-
-.wallpaper-profile img{
-  width:55px;
-  height:55px;
-  border-radius:50%;
-  object-fit:cover;
-  border:2px solid rgba(0,229,255,0.5);
-}
-
-.wallpaper-profile h4{
-  font-size:17px;
-  margin-bottom:4px;
-}
-
-.wallpaper-profile span{
-  color:#bdbdbd;
-  font-size:14px;
-}
-
-/* =========================
-DOWNLOAD BUTTON
-========================= */
-
-.download-btn{
-  width:100%;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-decoration:none;
-  padding:14px 20px;
-  border-radius:14px;
-  font-weight:700;
-  background:linear-gradient(135deg,#00e5ff,#00ffb7);
-  color:#000;
-  transition:0.3s;
-}
-
-.download-btn:hover{
-  transform:translateY(-4px);
-  box-shadow:0 0 25px rgba(0,255,255,0.4);
-}
-
-/* =========================
-FOUNDERS
-========================= */
-
-.founders{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:30px;
-}
-
-.founder-card{
-  background:rgba(255,255,255,0.05);
-  border-radius:25px;
-  padding:40px 30px;
-  text-align:center;
-  border:1px solid rgba(255,255,255,0.08);
-  transition:0.3s;
-}
-
-.founder-card:hover{
-  transform:translateY(-8px);
-  box-shadow:0 0 25px rgba(0,255,255,0.15);
-}
-
-.founder-card img{
-  width:120px;
-  height:120px;
-  border-radius:50%;
-  object-fit:cover;
-  margin-bottom:20px;
-  border:4px solid rgba(0,229,255,0.4);
-}
-
-.founder-card h3{
-  font-size:26px;
-  margin-bottom:10px;
-}
-
-.founder-card span{
-  color:#00e5ff;
-  font-weight:500;
-}
-
-/* =========================
-FOOTER
-========================= */
-
-footer{
-  margin-top:80px;
-  padding:70px 7% 35px;
-  background:rgba(0,0,0,0.35);
-  border-top:1px solid rgba(255,255,255,0.08);
-}
-
-.footer-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:40px;
-  margin-bottom:50px;
-}
-
-.footer-box h2{
-  margin-bottom:18px;
-  color:#00e5ff;
-}
-
-.footer-box p{
-  color:#cfcfcf;
-  line-height:1.8;
-}
-
-.footer-links{
-  display:flex;
-  flex-direction:column;
-  gap:14px;
-}
-
-.footer-links a{
-  text-decoration:none;
-  color:#d8d8d8;
-  transition:0.3s;
-}
-
-.footer-links a:hover{
-  color:#00e5ff;
-}
-
-.footer-bottom{
-  border-top:1px solid rgba(255,255,255,0.08);
-  padding-top:25px;
-  text-align:center;
-  color:#a9a9a9;
-}
-
-/* =========================
-RESPONSIVE NAV
-========================= */
-
-@media(max-width:700px){
-
-  .hamburger{
-    display:flex;
-  }
-
-  .nav-links{
-    position:absolute;
-    top:70px;
-    right:7%;
-    flex-direction:column;
-    background:rgba(10,15,30,0.95);
-    padding:20px;
-    border-radius:15px;
-    display:none;
-  }
-
-  .nav-links.active{
-    display:flex;
-  }
-
-  nav{
-    flex-direction:row;
-  }
-
-}
-
-/* hamburger animation */
-.hamburger.active span:nth-child(1){
-  transform:rotate(45deg) translateY(8px);
-}
-.hamburger.active span:nth-child(2){
-  opacity:0;
-}
-.hamburger.active span:nth-child(3){
-  transform:rotate(-45deg) translateY(-8px);
-}
-
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"><style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;color:#fff9ee;background:#070d1d}
+.scene{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:5rem 1rem;background:radial-gradient(ellipse at 73% 26%,#243657,transparent 58%),linear-gradient(#080d20,#122039 75%,#080e1c)}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.scene::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,#070d20ad 0%,#070d2044 48%,transparent 74%),linear-gradient(0deg,#05091499,transparent 32%)}
+.brand{position:absolute;top:clamp(1.25rem,4vw,3rem);left:clamp(1.25rem,5vw,4.5rem);font-size:.8rem;font-weight:750;letter-spacing:.24em}
+.brand span{color:#f7d99b}
+.center{position:relative;width:min(100%,56rem);display:grid;justify-items:center;text-align:center}
+.title{position:absolute;bottom:calc(100% + clamp(1.25rem,4vh,3rem));width:100%;margin:0;font:400 clamp(2.75rem,8vw,7.75rem)/.9 Georgia,serif;letter-spacing:-.065em;text-shadow:0 5px 25px #0009}
+#intro,#greeting{font:400 clamp(2.8rem,9vw,8rem)/1.12 "Great Vibes","Segoe Script","Brush Script MT",cursive;letter-spacing:0;color:#ffe4ac;text-shadow:0 0 26px #edab5666,0 4px 20px #000} @media(max-height:500px){#intro,#greeting{font-size:clamp(2rem,10vh,4.5rem)}} .title em{display:block;font-weight:400;color:#f5d79b}
+button{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:56px;padding:.85rem 1.45rem;border:1px solid #ffe4b2;border-radius:100px;background:#f6d89d;color:#181424;font:750 .9rem system-ui,sans-serif;cursor:pointer;box-shadow:0 0 38px #f7c46c42;transition:background .2s,box-shadow .2s}
+button:hover{background:#ffebc9;box-shadow:0 0 48px #f7c46c70}
+button:focus-visible{outline:2px solid white;outline-offset:5px}
+button span{font-size:1.15rem}
+.actions{position:absolute;top:calc(100% + 1rem)} .visit{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.15rem;border:1px solid #f5d79b88;border-radius:100px;background:#0c1428e6;color:#fff0cf;font-size:.87rem;font-weight:650;text-decoration:none} .visit:hover{background:#25324a} .visit:focus-visible{outline:2px solid #fff;outline-offset:4px} .title [hidden],.actions[hidden]{display:none}
+@media(max-height:500px){.title{font-size:clamp(2rem,8vh,3.2rem);bottom:calc(100% + .85rem)}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+.copyright{position:absolute;inset:auto 1rem max(1rem,env(safe-area-inset-bottom));margin:0;text-align:center;color:#e0e5f1;font-size:.75rem;text-shadow:0 1px 6px #000}
+#intro:not([hidden]){display:grid;justify-items:center;line-height:.97}
+.intro-first,.intro-second{display:block;white-space:nowrap;padding-inline:.22em}
+.intro-second{font-size:.91em;margin-top:.08em}
+.title:has(#intro:not([hidden])){bottom:calc(100% + clamp(1rem,3.5svh,2.5rem))}
+@media(max-height:500px){.title:has(#intro:not([hidden])){bottom:calc(100% + .75rem)}}
+
+body{background:#07091b;font-family:"arial",system-ui,sans-serif}
+.scene{background:radial-gradient(ellipse at 50% 75%,#211c43,transparent 58%),linear-gradient(#07091b,#10152e)}
+.aurora{position:absolute;inset:-24% -12% 25%;z-index:-3;pointer-events:none;opacity:.64;background:radial-gradient(ellipse at 34% 47%,#41e1b65e,transparent 47%),radial-gradient(ellipse at 72% 42%,#7970f170,transparent 47%);transform:rotate(-13deg);transition:opacity .7s,transform .7s}
+.lights-on .aurora{opacity:1;transform:rotate(-8deg) scale(1.12)}
+.scene::after{background:radial-gradient(ellipse at center,#07091b88,transparent 63%),linear-gradient(0deg,#060817ae,transparent 29%)}
+.brand{color:#d9e9f4}.brand span{color:#78f4d1}
+#intro:not([hidden]){font-family:Arial,sans-serif;font-size:clamp(2.6rem,10vw,8rem);line-height:.91;font-weight:700;letter-spacing:-.085em;color:#f4f8ff;text-shadow:0 0 44px #8ac9ff44}
+.intro-second{font-size:.58em;letter-spacing:.18em;text-transform:uppercase;color:#9bf6dd;margin-top:.31em;padding-left:.4em}
+#greeting{color:#eafff8;text-shadow:0 0 34px #5cf5c677,0 4px 20px #000}
+button{background:#a1f6df;border-color:#c5ffef;color:#09251f;box-shadow:0 0 42px #62ebc74d}
+button:hover{background:#d2fff1;box-shadow:0 0 50px #62ebc780}
+.visit{border-color:#acecda88;color:#d3fff3}
+@media(max-height:500px){#intro:not([hidden]){font-size:clamp(1.9rem,10vh,3.6rem)}}
+@media(prefers-reduced-motion:reduce){.aurora{transition:none}}
+
+@media(prefers-reduced-motion:no-preference){
+  .brand{animation:reveal .65s ease-out both}
+  #intro:not([hidden]) .intro-first{animation:reveal .65s .08s ease-out both}
+  #intro:not([hidden]) .intro-second{animation:reveal .65s .21s ease-out both}
+  .center button{animation:reveal .65s .35s ease-out both}
+  #greeting:not([hidden]){display:inline-block;animation:greeting-in .7s cubic-bezier(.2,.75,.25,1) both}
+  .actions:not([hidden]){animation:reveal .45s .24s ease-out both}
+  .aurora{animation:aurora-drift 14s ease-in-out infinite alternate}
+}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes greeting-in{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes aurora-drift{from{background-position:0 50%}to{background-position:100% 50%}}
+.aurora{background-size:135% 110%}
 </style>
 </head>
-
 <body>
-
-<!-- BACKGROUND -->
-<div class="bg-animation">
-  <span></span><span></span><span></span><span></span><span></span><span></span>
-</div>
-
-<!-- NAV -->
-<nav>
-
-  <div class="logo">VISUAL ANIIMS</div>
-  
-
-
-  <div class="nav-links" id="navLinks">
-    <a href="#software">Software</a>
-    <a href="#projects">Projects</a>
-    <a href="#wallpapers">Wallpapers</a>
-    <a href="#founders">Founders</a>
-    <a href="#footer">Contact</a>
+<main class="scene">
+  <div class="aurora" aria-hidden="true"></div><canvas aria-hidden="true"></canvas>
+  <div class="brand">VISUAL ANIIMS</div>
+  <div class="center">
+    <h1 class="title" aria-live="polite"><span id="intro"><span class="intro-first"></span><span class="intro-second"></span></span><span id="greeting" hidden>Merry Christmas</span></h1>
+    <button type="button" aria-pressed="false">LIGHT ON</button>
+    <div class="actions" hidden><a class="visit" href="main.html">Visit website</a></div>
   </div>
-
-  <!-- HAMBURGER -->
-  <div class="hamburger" id="hamburger">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-
-  <div class="hero-content">
-
-    <h1>
-      NEXT LEVEL <br>3D MODELING & ANIMATION
-    </h1>
-
-    <p>
-      Welcome to <b>VISUAL ANIIMS</b>.
-      We create high quality 3D models and animations with a focus on creative and professional visual design. While not specializing in sculpting. We also work on external projects, helping bring different ideas and concepts to life through detailed 3D visuals. In addition, we design unique 3D wallpapers that anyone can download and use freely on their devices.
-
-    </p>
-
-    <div class="hero-buttons">
-      <a href="#projects" class="btn-primary">Explore Projects</a>
-      <a href="#footer" class="btn-secondary">Contact us</a>
-    </div>
-
-  </div>
-
-</section>
-
-<!-- =========================
-USE SOFTWARE
-========================= -->
-
-<section id="software">
-
-  <h2 class="section-title">USE SOFTWARE</h2>
-
-  <p class="section-desc">
-    Professional software tools we use for 3D modeling, animation and creative design.
-  </p>
-
-  <div class="software-grid">
-
-    <!-- SOFTWARE 01 -->
-     <div class="software-card">
-
-      <div class="software-circle">
-        <img src="unreal engine.jpg" alt="Unreal Engine">
-      </div>
-
-      <h3>Unreal Engine</h3>
-
-    </div>
-    
-    <!-- SOFTWARE 02 -->
-    <div class="software-card">
-
-      <div class="software-circle">
-        <img src="blender.jpg" alt="Blender">
-      </div>
-
-      <h3>Blender</h3>
-
-    </div>
-
-    <!-- SOFTWARE 03 -->
-    <div class="software-card">
-
-      <div class="software-circle">
-        <img src="after effect.jpg" alt="After Effects">
-      </div>
-
-      <h3>After Effects</h3>
-
-    </div>
-
-    <!-- SOFTWARE 04 -->
-    <div class="software-card">
-
-      <div class="software-circle">
-        <img src="photoshop.jpg" alt="Photoshop">
-      </div>
-
-      <h3>Photoshop</h3>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- PROJECTS -->
-
-<section id="projects">
-
-  <h2 class="section-title">3D PROJECTS</h2>
-
-  <p class="section-desc">
-    Professional 3D Modeling & Animation Creations
-  </p>
-
-  <div class="projects-grid">
-
-    <div class="project-card">
-      <img src="V1.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Car rim</h3>
-
-        <p>
-          Realistic environments, landscapes and cinematic world building.
-        </p>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <img src="V2.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Sniper bullets</h3>
-
-        <p>
-          Realistic environments, landscapes and cinematic world building.
-        </p>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <img src="V3.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Subway</h3>
-
-        <p>
-          Realistic environments, landscapes and cinematic world building.
-        </p>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <img src="V4.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Stair case</h3>
-
-        <p>
-          Smooth cinematic animations with futuristic world building.
-        </p>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <img src="V6.jpg" alt="">
-
-      <div class="project-content">
-        <h3>House Modeling & Animation</h3>
-
-        <p>
-          Smooth cinematic animations with futuristic world building.
-        </p>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <img src="V8.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Gun scope</h3>
-
-        <p>
-          Realistic environments, landscapes and cinematic world building.
-        </p>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <img src="V9.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Car Modeling & Animation</h3>
-
-        <p>
-          Smooth Realistic environments and cinematic animations with futuristic creative storytelling.
-        </p>
-      </div>
-    </div>
-    
-    <div class="project-card">
-      <img src="V5.jpg" alt="">
-
-      <div class="project-content">
-        <h3>Stair case</h3>
-
-        <p>
-          Smooth cinematic animations with futuristic world building.
-        </p>
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
-<!-- WALLPAPERS -->
-
-<section id="wallpapers">
-
-  <h2 class="section-title">3D WALLPAPERS</h2>
-
-  <p class="section-desc">
-    Creative wallpaper designs made for mobile, desktop and digital screens.
-  </p>
-
-  <div class="projects-grid">
-
-    <!-- WALLPAPER 01 -->
-    <div class="project-card">
-
-      <img src="C1.jpg" alt="">
-
-      <div class="project-content">
-
-        <div class="wallpaper-profile">
-
-          <img src="1.jpg" alt="profile">
-
-          <div>
-            <h4>CRAZY BLACK ELITE</h4>
-            <span>Super Amoled cinematic neon wallpapers</span>
-          </div>
-
-        </div>
-
-        <a href="https://zedge.sng.link/At560/ay3k/r_85ee0fb7ac?_dl=https%3A%2F%2Fzedge.me%2Fcrazy-black-elite-1236834127&_fallback_redirect=https%3A%2F%2Fzedge.me%2Fcrazy-black-elite-1236834127" class="download-btn">
-          Download Wallpaper
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- WALLPAPER 02 -->
-    <div class="project-card">
-
-      <img src="D1.jpg" alt="">
-
-      <div class="project-content">
-
-        <div class="wallpaper-profile">
-
-          <img src="2.jpg" alt="profile">
-
-          <div>
-            <h4>DARK THUNDER</h4>
-            <span>Super Amoled cinematic neon wallpapers</span>
-          </div>
-
-        </div>
-
-        <a href="https://zedge.me/dark-thunder-341183255" class="download-btn">
-          Download Wallpaper
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- WALLPAPER 03 -->
-    <div class="project-card">
-
-      <img src="F1.jpg" alt="">
-
-      <div class="project-content">
-
-        <div class="wallpaper-profile">
-
-          <img src="3.jpg" alt="profile">
-
-          <div>
-            <h4>FRAME FOLIO</h4>
-            <span>Super Amoled cinematic neon wallpapers</span>
-          </div>
-
-        </div>
-
-        <a href="https://zedge.me/frame-folio" class="download-btn">
-          Download Wallpaper
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- WALLPAPER 04 -->
-    <div class="project-card">
-
-      <img src="L1.jpg" alt="">
-
-      <div class="project-content">
-
-        <div class="wallpaper-profile">
-
-          <img src="4.jpg" alt="profile">
-
-          <div>
-            <h4>LIMINOX</h4>
-            <span>Super Amoled cinematic neon wallpapers</span>
-          </div>
-
-        </div>
-
-        <a href="https://zedge.me/liminox-769636233" class="download-btn">
-          Download Wallpaper
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- WALLPAPER 05 -->
-    <div class="project-card">
-
-      <img src="IR1.jpg" alt="">
-
-      <div class="project-content">
-
-        <div class="wallpaper-profile">
-
-          <img src="5.jpg" alt="profile">
-
-          <div>
-            <h4>INFINITY RENDER</h4>
-            <span>Super Amoled cinematic neon wallpapers</span>
-          </div>
-
-        </div>
-
-        <a href="https://zedge.sng.link/At560/ay3k/r_0e452e334f?_dl=https%3A%2F%2Fzedge.me%2Finfinity-render&_fallback_redirect=https%3A%2F%2Fzedge.me%2Finfinity-render" class="download-btn">
-          Download Wallpaper
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FOUNDERS -->
-
-<section id="founders">
-
-  <h2 class="section-title">FOUNDERS</h2>
-
-  <p class="section-desc">
-    The creative minds behind <b>VISUAL ANIIMS</b>
-  </p>
-
-  <div class="founders">
-
-    <div class="founder-card">
-      <img src="shamal.jpg" alt="">
-
-      <h3>Shamal Punchihewa</h3>
-
-      <span>B.Tech Multimedia and Web Technology [UG].</span><br>
-      <font size="2">Founder of Visual aniims, Aniims Studio, <br>8D Aniims, AI Aniims.</font><br>
-      <font size="2">Antivisual Engine Designer & Developer.</font>
-      <!--<span>Founder of Visual aniims, Aniims Studio, </span>-->
-    </div>
-
-    <div class="founder-card">
-      <img src="roshan.jpg" alt="">
-
-      <h3>Roshan Punchihewa</h3>
-
-      <span>BEng (Hons) Civil Engineering.</span><br>
-      <span>NDES (Civil, sp. Building & Structural Engineering).</span><br>
-      <font size="2">Founder of Archi Aniims & CO - Founder of Visual Aniims.</font><br>
-      <!--<span>Founder of Visual aniims, Aniims Studio, </span>-->
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FOOTER -->
-
-<footer id="footer">
-
-  <div class="footer-grid">
-
-    <div class="footer-box">
-
-      <h2>VISUAL ANIIMS</h2>
-
-      <p>
-        Professional 3D Modeling, 3D Animation and Creative Wallpaper Design Studio.
-        Creating futuristic digital visuals with imagination and innovation.
-      </p>
-
-    </div>
-
-    <div class="footer-box">
-
-      <h2>Follow Us</h2>
-
-      <div class="footer-links">
-        <a href="https://www.artstation.com/shamalmilinda7">Artstation</a>
-        <a href="https://www.deviantart.com/antivisual-engine">Deviantart</a>
-        <a href="https://ko-fi.com/antivisual_engine">Ko-Fi</a>
-        <a href="https://www.shutterstock.com/g/VISUAL++ANIIMS">Shutter Stock</a>
-        <a href="https://stock.adobe.com/lk/contributor/211666020/AI%20ANIIMS">Adobe Stock</a>
-        <a href="https://www.youtube.com/channel/UCBcRB10kwgeylmWTBaP56dg">Youtube</a>
-        <a href="https://www.facebook.com/profile.php?id=100092211406612&mibextid=ZbWKwL">Facebook</a>
-      </div>
-
-    </div>
-
-    <div class="footer-box">
-
-      <h2>Products Download</h2>
-
-      <div class="footer-links">
-        <a href="https://shamalmilinda.github.io/8DANIIMS.github.io/link_1/Dark%20Thunder.html">Phone Wallpapers</a>
-        <a href="https://shamalmilinda.github.io/AI-ANIIMS-IMAGE-BUNDLE/">AI Image Bundles</a>
-        <a href="https://shamalmilinda.github.io/AI-ANIIMS-IMAGE-PROMPT/">AI Prompt Bundles</a>
-        <a href="https://shamalmilinda.github.io/8DANIIMS.github.io/author.html">8D Audios</a>
-      </div>
-
-    </div>
-
-    <div class="footer-box">
-
-      <h2>Contact us</h2>
-
-      <div class="footer-links">
-        <a href="#">visualaniims23@gmail.com</a>
-        <a href="#">+94 75 214 3840</a>
-        <a href="#">+94 71 307 5604</a>
-        <a href="#">+94 75 074 3321</a>
-        <a href="#">+94 70 453 2818</a>
-        <a href="#">Kurunegala, Sri Lanka.</a>
-      </div>
-
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    © 2026 VISUAL ANIIMS - All Rights Reserved.
-  </div>
-
-</footer>
-
-<!-- JS -->
+  <footer class="copyright">&copy; 2026 VISUAL ANIIMS. All rights reserved.</footer>
+</main>
 <script>
-const hamburger = document.getElementById("hamburger");
-const navLinks = document.getElementById("navLinks");
+const canvas = document.querySelector("canvas");
+const ctx = canvas.getContext("2d");
+const button = document.querySelector("button");
+const intro = document.querySelector('#intro');
+const greeting = document.querySelector('#greeting');
+const actions = document.querySelector('.actions');
+const motion = matchMedia("(prefers-reduced-motion: reduce)");
+let width, height, lit = false, frame, litAt = 0;
+const stars = Array.from({length: 180}, () => [Math.random(), Math.random(), Math.random()]);
+const snow = Array.from({length: 75}, () => [Math.random(), Math.random(), Math.random()]);
+const lights = Array.from({length: 62}, () => [Math.random(), Math.random(), Math.random()]).sort((a, b) => b[1] - a[1]);
 
-hamburger.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
-  hamburger.classList.toggle("active");
+function glow(x, y, radius, color) {
+  const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
+  gradient.addColorStop(0, color);
+  gradient.addColorStop(1, "transparent");
+  ctx.fillStyle = gradient;
+  ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+}
+
+function dot(x, y, radius, color) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.arc(x, y, radius, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+function pine(x, base, size, color) {
+  ctx.fillStyle = color;
+  ctx.fillRect(x - size * .019, base - size * .13, size * .038, size * .13);
+  for (let tier = 5; tier >= 0; tier--) {
+    const top = base - size + tier * size * .12;
+    const spread = size * (.10 + tier * .029);
+    ctx.beginPath();
+    ctx.moveTo(x, top);
+    ctx.quadraticCurveTo(x + spread * .36, top + size * .20, x + spread, top + size * .30);
+    ctx.quadraticCurveTo(x, top + size * .34, x - spread, top + size * .30);
+    ctx.quadraticCurveTo(x - spread * .36, top + size * .20, x, top);
+    ctx.fill();
+  }
+}
+
+function draw(time) {
+  const seconds = time / 1000;
+  ctx.clearRect(0, 0, width, height);
+  for (const [x, y, s] of stars) {
+    dot(x * width, y * height * .81, .35 + s ** 4, "rgba(231,240,255," + (.19 + s * (.36 + .13 * Math.sin(seconds * (1 + x) + y * 40))) + ")");
+  }
+
+  const moonX = width * .83;
+  const moonY = height * .19;
+  const moon = Math.min(width * .07, height * .055, 44);
+  glow(moonX, moonY, moon * 3.5, "#afc8fd49");
+  dot(moonX, moonY, moon, "#e6eeff");
+  for (const [x, y, s] of stars.slice(0, 23)) {
+    const angle = x * Math.PI * 2;
+    const distance = Math.sqrt(y) * moon * .78;
+    glow(moonX + Math.cos(angle) * distance, moonY + Math.sin(angle) * distance, 2 + s * moon * .19, "#a4b6d449");
+  }
+
+  for (let layer = 0; layer < 3; layer++) {
+    const base = height * (.84 + layer * .068);
+    ctx.fillStyle = ["#222644", "#151a35", "#0a1024"][layer];
+    ctx.beginPath();
+    ctx.moveTo(0, base);
+    for (let x = 0; x <= width + 24; x += 24) {
+      const slope = Math.sin(x / width * 10 + layer) * height * .038;
+      ctx.lineTo(x, base + slope);
+    }
+    ctx.lineTo(width, height);
+    ctx.lineTo(0, height);
+    ctx.fill();
+    stars.slice(layer * 24, layer * 24 + 24).forEach(([x, y]) => {
+      const ground = base + Math.sin(x * 10 + layer) * height * .038;
+      pine(x * width, ground + 8, height * (.045 + y * .16), ["#182b43", "#102137", "#0a1728"][layer]);
+    });
+  }
+
+  const treeX = width * (width < 600 ? .78 : .81);
+  const treeBase = height * .94;
+  const treeSize = Math.min(height * .44, width * .85);
+  if (lit) glow(treeX, treeBase - treeSize * .42, treeSize * .72, "#e5a34134");
+  pine(treeX, treeBase, treeSize, "#0a1e29");
+
+  if (lit) {
+    const progress = motion.matches ? 1 : Math.max(0, Math.min(1, (time - litAt) / 1150));
+    for (const [x, y, s] of lights.slice(0, Math.ceil(progress * lights.length))) {
+      const depth = .19 + y * .72;
+      const bulbX = treeX + (x - .5) * depth * treeSize * .43;
+      const bulbY = treeBase - treeSize + depth * treeSize;
+      const radius = 4 + s * 3 + Math.sin(seconds * 1.7 + x * 20) * 1.5;
+      glow(bulbX, bulbY, radius, s > .83 ? "#ff8a7799" : "#ffd481aa");
+      dot(bulbX, bulbY, .7 + s * 1.2, s > .83 ? "#ffc2a6" : "#fff0af");
+    }
+    ctx.globalAlpha = Math.max(0, (progress - .72) / .28);
+    const starY = treeBase - treeSize;
+    glow(treeX, starY, 36, "#ffe3a9bb");
+    ctx.font = "24px Georgia";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "#fff4c9";
+    ctx.fillText("✦", treeX, starY);
+    ctx.globalAlpha = 1;
+  }
+  const snowOpacity = lit ? .6 : .38;
+  for (const [x, y, s] of snow) {
+    const depth = s < .55 ? .24 : s < .88 ? .58 : 1;
+    const fall = (y + seconds * (.012 + depth * .055)) % 1;
+    dot(x * width + Math.sin(seconds + y * 25) * (5 + depth * 22), fall * height, .3 + depth * 1.9, "rgba(240,246,255," + snowOpacity * (s * .7 + .3) + ")");
+  }
+}
+
+function render(time) {
+  draw(motion.matches ? 0 : time);
+  if (!motion.matches) frame = requestAnimationFrame(render);
+}
+
+function resize() {
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  width = canvas.clientWidth;
+  height = canvas.clientHeight;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  draw(motion.matches ? 0 : performance.now());
+}
+
+button.addEventListener("click", () => {
+  lit = !lit;
+  litAt = performance.now();
+  document.querySelector(".scene").classList.toggle("lights-on", lit);
+  button.setAttribute("aria-pressed", String(lit));
+  intro.hidden = lit;
+  greeting.hidden = !lit;
+  actions.hidden = !lit;
+  if (motion.matches) draw(0);
 });
-</script>
 
+addEventListener("resize", resize);
+motion.addEventListener("change", () => {
+  cancelAnimationFrame(frame);
+  render(performance.now());
+});
+resize();
+render(performance.now());
+</script>
 </body>
 </html>
+
